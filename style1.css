@@ -1,0 +1,36 @@
+.square-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, 150px);
+    gap:25px;
+    justify-content:center;
+    margin-top:40px;
+}
+
+.square-box{
+    width:150px;
+    height:150px;
+    background:#1e1e1e;
+    color:#eee;
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-weight:bold;
+    border-radius:10px;
+    border:1px solid #333;
+    transition:0.3s;
+}
+
+.square-box:hover{
+    background:#2c2c2c;
+    transform:scale(1.05);
+}
+
+.logout-box{
+    background:#2a1a1a;
+}
+
+.logout-box:hover{
+    background:#3a2222;
+}

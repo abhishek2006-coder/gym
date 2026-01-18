@@ -1,0 +1,37 @@
+CREATE DATABASE gym_project;
+USE gym_project;
+
+-- Admin table
+CREATE TABLE admin (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50),
+    password VARCHAR(50)
+);
+
+INSERT INTO admin (username,password) VALUES ('admin','admin123');
+
+-- Members table
+CREATE TABLE members (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    member_id VARCHAR(20),
+    name VARCHAR(100),
+    phone VARCHAR(15),
+    join_date DATE
+);
+
+-- Trainers table
+CREATE TABLE trainers (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    phone VARCHAR(15)
+);
+
+-- Payments table
+CREATE TABLE payments (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    member_id VARCHAR(20),
+    months INT,
+    amount INT,
+    pay_date DATE,
+    expiry_date DATE
+);
